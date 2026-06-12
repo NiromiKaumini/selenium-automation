@@ -5,7 +5,11 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.LibraryManagementSystem</groupId>
+<<<<<<< HEAD
     <artifactId>automation</artifactId>
+=======
+    <artifactId>LibraryManagementSystem</artifactId>
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -13,6 +17,7 @@
         <maven.compiler.target>23</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+<<<<<<< HEAD
 
     <dependencies>
         <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
@@ -49,4 +54,7 @@
         </plugins>
     </build>
 
+=======
+    
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
 </project>

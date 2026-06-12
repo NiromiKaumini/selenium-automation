@@ -4,6 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
+<<<<<<< HEAD
     <list default="true" id="27c5bb59-0a4c-47f3-86d9-7fb51320b484" name="Changes" comment="">
       <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
@@ -22,11 +23,15 @@
       <change afterPath="$PROJECT_DIR$/src/utilities/WaitUtils.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
+=======
+    <list default="true" id="f43342a8-1723-437d-8061-93d9631967c9" name="Changes" comment="" />
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+<<<<<<< HEAD
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
@@ -34,13 +39,21 @@
       </list>
     </option>
   </component>
+=======
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
+<<<<<<< HEAD
   "associatedIndex": 1
 }]]></component>
   <component name="ProjectId" id="2wMoHx1FoT6h66sqUAIvsSZvH8p" />
+=======
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="2rkY2MvB9MryjOJaMgNn7rXxABG" />
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -49,20 +62,34 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
+<<<<<<< HEAD
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/USER/Documents/QA-/automation/src/main/java/com/LibraryManagementSystem/Main.java"
+=======
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/USER/Documents/QA-/DevStackLibraryManagementSystem/LibraryManagementSystem/src/main/java/com/LibraryManagementSystem/Main.java"
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
   }
 }]]></component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
+<<<<<<< HEAD
       <changelist id="27c5bb59-0a4c-47f3-86d9-7fb51320b484" name="Changes" comment="" />
       <created>1745860723423</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1745860723423</updated>
+=======
+      <changelist id="f43342a8-1723-437d-8061-93d9631967c9" name="Changes" comment="" />
+      <created>1737104337682</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1737104337682</updated>
+>>>>>>> 275cdf2aa81a3877ee4099ea7e942449e714ac97
     </task>
     <servers />
   </component>
